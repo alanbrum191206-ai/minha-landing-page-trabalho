@@ -6,7 +6,7 @@ import Services from './Services';
 import SpecialOffer from './SpecialOffer';
 import Subscribe from './Subscribe';
 import SuperQuality from './SuperQuality';
-
+import PersonalLanding from './PersonalLanding';
 
 export {
     Hero,
@@ -16,5 +16,6 @@ export {
     Services,
     SpecialOffer,
     Subscribe,
-    SuperQuality
+    SuperQuality,
+    PersonalLanding
 }
