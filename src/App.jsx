@@ -1,10 +1,10 @@
-import { PersonalLanding } from "./sections";
-import Nav from './components/Nav'
+import Nav from './components/Nav';
+import PersonalLanding from './sections/PersonalLanding';
 
 const App = () => (
-  <main className="relative">
+  <main className="relative bg-navy-dark">
     <Nav />
-    <section className="xl:padding-l wide:padding-r padding-b"><PersonalLanding /></section>
+    <PersonalLanding />
   </main>
 );
 

@@ -14,6 +14,7 @@ export default {
       '2xl': ['24px', '29.26px'],
       '3xl': ['28px', '50px'],
       '4xl': ['48px', '58px'],
+      '5xl': ['56px', '64px'],
       '8xl': ['96px', '106px']
     },
     extend: {
@@ -22,22 +23,22 @@ export default {
         montserrat: ['Montserrat', 'sans-serif'],
       },
       colors: {
-        'primary': "#ECEEFF",
-        "coral-red": "#FF6452",
-        "slate-gray": "#6D6D6D",
-        "pale-blue": "#F5F6FF",
-        "white-400": "rgba(255, 255, 255, 0.80)",
-        "brand-blue": "#0F4C81",
-        "brand-dark": "#0B1738",
-        "brand-light": "#EFF8FF",
-        "brand-cool": "#1D4ED8"
+        'jet':          '#0A0A0A',
+        'navy-dark':    '#0B2447',
+        'navy-mid':     '#0D3B6B',
+        'electric':     '#1D4ED8',
+        'electric-lt':  '#3B82F6',
+        'off-white':    '#F8FAFC',
+        'slate-gray':   '#6D6D6D',
+        'white-400':    'rgba(255,255,255,0.80)',
+        'brand-blue':   '#0F4C81',
+        'brand-dark':   '#0B2447',
+        'brand-light':  '#EFF8FF',
+        'brand-cool':   '#1D4ED8',
       },
       boxShadow: {
-        '3xl': '0 10px 40px rgba(0, 0, 0, 0.1)'
-      },
-      backgroundImage: {
-        'hero': "url('assets/images/collection-background.svg')",
-        'card': "url('assets/images/thumbnail-background.svg')",
+        '3xl': '0 10px 40px rgba(0, 0, 0, 0.15)',
+        'blue': '0 8px 32px rgba(29, 78, 216, 0.35)',
       },
       screens: {
         "wide": "1440px"
@@ -45,4 +46,4 @@ export default {
     },
   },
   plugins: [],
-} 
+}
